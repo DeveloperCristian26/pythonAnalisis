@@ -24,8 +24,6 @@ print(frutas)
 frutas.clear()
 print(frutas)
 
-frutas[0] = "mango"
-
 frutas.insert(4,"aguacate")
 
 print(frutas)
@@ -37,4 +35,9 @@ notas=[4.5,3.5,2.5]
 sumar = sum(notas)
 print(sumar)
 promedio = sumar / len(notas)
-print("promedio: ",promedio)
+
+notas=[3.5,4.1,2.7]
+sumar = sum(notas)
+print(sumar)
+promedio = sumar / len(notas)
+print("promedio: ", round(promedio,2))
