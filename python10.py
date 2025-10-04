@@ -1,0 +1,33 @@
+# edad = 17
+
+# if edad >= 18:
+#     print("Puede Votar")
+# else:
+#     print("No puede votar")
+
+
+# nota1 = float(input("Ingrese la primera nota: "))
+# nota2 = float(input("Ingrese la segunda nota: "))
+# nota3 = float(input("Ingrese la tercera nota: "))
+# promedio = (nota1 + nota2 + nota3) /3
+
+
+# if promedio >=4.6:
+#     print("Excelente")
+# elif nota1 >=4.0:
+#     print("Bueno")
+# elif nota1 >=3.0:
+#     print("Aceptable")
+# else:
+#     print("Reprobado")
+
+nota1 = float(input("Ingrese la primera nota: "))
+nota2 = float(input("Ingrese la segunda nota: "))
+nota3 = float(input("Ingrese la tercera nota: "))
+promedio = (nota1 + nota2 + nota3) /3
+print("Su promedio es:", promedio)
+
+if promedio >=3.0:
+    print("Aprobó")
+else:
+    print("Reprobó")
